@@ -3,7 +3,7 @@ import path from 'path';
 import BadRequestException from '../exceptions/badRequest.exception.js';
 import generateId from '../utils/generateId.js';
 import wordSeparator from '../utils/wordSeparator.js';
-import isPolindrome from '../utils/isPolindrome.js';
+import isPalindrome from '../utils/isPalindrome.js';
 const filePath = path.resolve('src/data/pets.json');
 
 const petService = {
@@ -111,13 +111,13 @@ const petService = {
     return result;
   },
 
-  getPolindromePetNames() {
+  getPalindromePetNames() {
     // baca data
     const raw = fs.readFileSync(filePath);
     const pets = JSON.parse(raw);
 
     const result = pets
-      .filter((pet) => isPolindrome(pet.nama))
+      .filter((pet) => isPalindrome(pet.nama))
       .map((pet) => ({
         id: pet.id,
         nama: pet.nama,
