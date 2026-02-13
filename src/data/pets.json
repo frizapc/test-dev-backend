@@ -1,0 +1,88 @@
+[
+  {
+    "id": "905-1770987490691",
+    "jenis": "anjing",
+    "ras": "Golden Retriever",
+    "nama": "Otto",
+    "karakteristik": [
+      "energik",
+      "senang bermain bola"
+    ],
+    "isFavorite": true
+  },
+  {
+    "id": "905-17709874906982",
+    "jenis": "anjing",
+    "ras": "Siberian Husky",
+    "nama": "Max",
+    "karakteristik": [
+      "bulunya yang lebat",
+      "matanya yang biru"
+    ],
+    "isFavorite": true
+  },
+  {
+    "id": "905-17709874906983",
+    "jenis": "anjing",
+    "ras": "Beagle",
+    "nama": "Bob",
+    "karakteristik": [
+      "ceria",
+      "aktif"
+    ],
+    "isFavorite": false
+  },
+  {
+    "id": "905-17709874906984",
+    "jenis": "kucing",
+    "ras": "Maine Coon",
+    "nama": "Luna",
+    "karakteristik": [
+      "anggun",
+      "manja"
+    ],
+    "isFavorite": true
+  },
+  {
+    "id": "905-17709874906985",
+    "jenis": "kucing",
+    "ras": "British Short Hair",
+    "nama": "Milo",
+    "karakteristik": [
+      "cerdas",
+      "aktif"
+    ],
+    "isFavorite": true
+  },
+  {
+    "id": "905-17709874906986",
+    "jenis": "ikan hias",
+    "ras": "Koi",
+    "nama": "Nana",
+    "karakteristik": [
+      "indah"
+    ],
+    "isFavorite": false
+  },
+  {
+    "id": "905-17709874906987",
+    "jenis": "ikan hias",
+    "ras": "mas",
+    "nama": "Goldie",
+    "karakteristik": [
+      "berwarna cerah"
+    ],
+    "isFavorite": false
+  },
+  {
+    "id": "905-1770987490698",
+    "jenis": "badak",
+    "ras": "Badak Jawa",
+    "nama": "Rino",
+    "karakteristik": [
+      "penakut",
+      "pemalu banget"
+    ],
+    "isFavorite": false
+  }
+]
