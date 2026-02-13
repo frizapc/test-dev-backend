@@ -6,6 +6,7 @@ const petController = {
       const data = petService.getAll();
 
       res.status(200).json({
+        success: true,
         message: 'Berhasil mengambil data hewan',
         data: data,
       });
@@ -21,6 +22,7 @@ const petController = {
       const result = petService.create(data);
 
       return res.status(201).json({
+        success: true,
         message: 'Hewan berhasil ditambahkan',
         data: result,
       });
@@ -36,6 +38,7 @@ const petController = {
       const result = petService.getFavorites(sort);
 
       res.status(200).json({
+        success: true,
         message: 'Berhasil mengambil hewan kesayangan',
         data: result,
       });
@@ -49,6 +52,7 @@ const petController = {
       const result = petService.updatePersiaToMaineCoon();
 
       res.status(200).json({
+        success: true,
         message: 'Berhasil mengganti ras kucing Persia menjadi Maine Coon',
         data: result,
       });
@@ -70,12 +74,13 @@ const petController = {
     }
   },
 
-  getPolindromePetNames(req, res, next) {
+  getPalindromePetNames(req, res, next) {
     try {
-      const result = petService.getPolindromePetNames();
+      const result = petService.getPalindromePetNames();
 
       res.status(200).json({
-        message: 'Berhasil mengambil hewan dengan nama yang polindrome',
+        success: true,
+        message: 'Berhasil mengambil hewan dengan nama yang palindrome',
         data: result,
       });
     } catch (err) {
