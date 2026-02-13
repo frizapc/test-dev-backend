@@ -11,7 +11,7 @@ router.patch(
   petController.updatePersiaToMaineCoon,
 );
 router.get('/count/type', petController.countByType);
-router.get('/polindromes', petController.getPolindromePetNames);
+router.get('/palindromes', petController.getPalindromePetNames);
 
 
 export default router;
