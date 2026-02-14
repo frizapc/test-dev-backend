@@ -8,7 +8,7 @@ const anagramCheckController = {
 
       res.status(200).json({
         success: true,
-        message: 'Kata tersebut adalah anagram',
+        message: 'Kata tersebut adalah Anagram',
       });
     } catch (err) {
       next(err);
