@@ -3,12 +3,12 @@ import petService from '../services/pet.service.js';
 const petController = {
   getAll(req, res, next) {
     try {
-      const data = petService.getAll();
+      const result = petService.getAll();
 
       res.status(200).json({
         success: true,
         message: 'Berhasil mengambil data hewan',
-        data: data,
+        data: result,
       });
     } catch (err) {
       next(err);
